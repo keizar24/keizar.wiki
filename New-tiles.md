@@ -10,4 +10,4 @@
 ![horse_b_black_purple](https://github.com/keizar24/keizar/assets/156846375/d8ad5614-dd64-4052-b703-a1b1a637bc99)
 ![rook_w_black_purple](https://github.com/keizar24/keizar/assets/156846375/f0c212a0-01e5-4d6d-9633-fe759d8783a7)
 ![rook_b_black_purple](https://github.com/keizar24/keizar/assets/156846375/0b10f50b-5f87-47c8-a7b3-737d0da03ed2)
-![PAWN 2024](https://github.com/keizar24/keizar/assets/156846375/877d94a7-2c29-4c72-bdac-2cb4f768bbaa)
+
